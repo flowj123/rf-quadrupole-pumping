@@ -1,0 +1,22 @@
+# Dependencies for the measurement-analysis notebooks in this folder.
+#
+# These notebooks analyse AWAKE / SPS machine-development (MD) *measurement* data
+# (tomographic reconstruction and oscilloscope traces). They are independent of
+# the BLonD simulation pipeline, hence this separate requirements file.
+#
+# Install into the same (or a fresh) virtual environment:
+#     pip install -r analysis/requirements.txt
+#
+# NOTE — two imported modules are NOT on PyPI and are NOT included in this
+# repository; put your local copies on PYTHONPATH for the notebooks to run:
+#   * plots       -> plots.mpl (uber_plot / uber_imshow / uber_bar) + plots/colormap.txt
+#   * my_scripts  -> tomographics, plot_phase_space, transfer_function_correction
+# `blond_common` is vendored in this repository (../blond_common).
+# The measurement input data (.parquet traces, transfer-function .txt files,
+# results .npz) is also not included here.
+
+numpy==1.26.3
+scipy==1.12.0
+matplotlib==3.8.2
+pandas
+longitudinal-tomography==3.4.3   # CERN longitudinal tomography (AWAKE_MD_analysis.ipynb)

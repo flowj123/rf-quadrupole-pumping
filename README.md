@@ -34,6 +34,7 @@ The manipulation has been studied for three machines:
 ```
 machines/        Simulation studies, one folder per machine (eic, sps, ps)
 md/              Machine-development scripts that set modulated RF programmes (pyjapc)
+analysis/        Notebooks analysing AWAKE/SPS MD measurement data (own requirements.txt)
 common/          Shared code: plotting helpers, fitting/utility functions, path helpers
 impedance/       Vendored impedance models + loaders (sps/, ps/) — large data via Git LFS
 blond_common/    Vendored BLonD-common library (fitting, RF/ring datatypes)
@@ -42,7 +43,8 @@ results/         Simulation output (git-ignored; results/samples/ holds curated 
 docs/            Notes and figures
 ```
 
-See each machine folder's `README.md` for what every script does and how to run it.
+See each machine folder's `README.md` for what every script does and how to run it, and
+[analysis/README.md](analysis/README.md) for the measurement-analysis notebooks.
 
 ## Setup
 
@@ -57,7 +59,9 @@ pip install -r requirements.txt
 pip install blond          # the BLonD tracking core (imported as `blond`)
 ```
 
-`requirements.txt` is a superset captured from the working environment; not every package is needed.
+`requirements.txt` lists the packages the simulation code needs (core + a few optional). The
+measurement-analysis notebooks have their own, separate dependencies in
+[analysis/requirements.txt](analysis/requirements.txt).
 
 ### Large data (Git LFS)
 
