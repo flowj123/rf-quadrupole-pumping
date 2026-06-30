@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "RF Quadrupole Pumping — longitudinal beam-dynamics simulations"
+authors:
+  - family-names: Flowerdew
+    given-names: Jake
+preferred-citation:
+  type: article
+  title: "Quadrupole pumping for bunch shortening in the Proton Synchrotron and Super Proton Synchrotron at CERN"
+  authors:
+    - family-names: Flowerdew
+      given-names: Jake
+    - family-names: Lasheen
+      given-names: Alexandre
+    - family-names: Damerau
+      given-names: Heiko
+    - family-names: Karpov
+      given-names: Ivan
+    - family-names: Heine
+      given-names: Ruben
+  journal: "JACoW"
+  volume: "IPAC2025"
+  year: 2025
+  doi: "10.18429/JACoW-IPAC2025-WEPS028"
+  url: "https://cds.cern.ch/record/2953604"
+  notes: "Paper ID WEPS028"

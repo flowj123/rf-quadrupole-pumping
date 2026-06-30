@@ -4,6 +4,12 @@ Longitudinal [BLonD](https://blond.web.cern.ch/) simulations of the RF manipulat
 **quadrupole pumping**, together with the **machine-development (MD)** scripts used to generate the
 modulated RF voltage programmes on real hardware.
 
+The method and these studies are described in
+[J. Flowerdew *et al.*, "Quadrupole pumping for bunch shortening in the Proton Synchrotron and Super
+Proton Synchrotron at CERN", IPAC2025, WEPS028](https://cds.cern.ch/record/2953604)
+([doi:10.18429/JACoW-IPAC2025-WEPS028](https://doi.org/10.18429/JACoW-IPAC2025-WEPS028)) — see
+[Reference](#reference) for the citation.
+
 ## What is quadrupole pumping?
 
 The RF voltage amplitude is modulated at a frequency close to **twice the synchrotron frequency**
@@ -84,3 +90,28 @@ Output is written under `results/<case_name>/`. Curated example figures live in
   `scipy.integrate.cumtrapz`, which was removed in recent SciPy (renamed `cumulative_trapezoid`).
   `machines/ps/rf_modulation_impedance.py` therefore needs an older SciPy, or a small compatibility
   shim, to run. The SPS and EiC studies are unaffected. See [machines/ps/README.md](machines/ps/README.md).
+
+## Reference
+
+If you use this work, please cite:
+
+> J. Flowerdew, A. Lasheen, H. Damerau, I. Karpov and R. Heine,
+> "Quadrupole pumping for bunch shortening in the Proton Synchrotron and Super Proton Synchrotron
+> at CERN", *JACoW* **IPAC2025**, WEPS028 (2025).
+> doi:[10.18429/JACoW-IPAC2025-WEPS028](https://doi.org/10.18429/JACoW-IPAC2025-WEPS028) ·
+> [CERN Document Server](https://cds.cern.ch/record/2953604)
+
+```bibtex
+@article{Flowerdew:2953604,
+      author        = "Flowerdew, Jake and Lasheen, Alexandre and Damerau, Heiko
+                       and Karpov, Ivan and Heine, Ruben",
+      title         = "{Quadrupole pumping for bunch shortening in the Proton
+                       Synchrotron and Super Proton Synchrotron at CERN}",
+      journal       = "JACoW",
+      volume        = "IPAC2025",
+      pages         = "WEPS028",
+      year          = "2025",
+      url           = "https://cds.cern.ch/record/2953604",
+      doi           = "10.18429/JACoW-IPAC2025-WEPS028",
+}
+```
