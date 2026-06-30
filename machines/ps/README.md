@@ -1,6 +1,6 @@
-# PS — proof-of-principle non-adiabatic bunch shortening
+# PS — proof-of-principle
 
-Proof-of-principle study of non-adiabatic bunch shortening in the CERN PS with intensity effects
+Proof-of-principle study of bunch rotation in the CERN PS with intensity effects
 (original longitudinal model by A. Lasheen, edited by J. Flowerdew). The full PS impedance stack
 (loader, toolbox and ~113 MB of model data) lives in [`impedance/ps/`](../../impedance/ps/) and is
 put on `sys.path` by the script's bootstrap.

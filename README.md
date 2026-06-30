@@ -26,8 +26,8 @@ The manipulation has been studied for three machines:
 |--------|---------|---------|
 | [machines/eic/](machines/eic/) | EiC-like collider ring | Study for the ALIVE collaboration |
 | [machines/sps/](machines/sps/) | CERN **SPS** | Bunch shortening for the **AWAKE** experiment |
-| [machines/ps/](machines/ps/)  | CERN **PS**  | Proof-of-principle, non-adiabatic bunch shortening |
-| [md/](md/) | SPS (hardware) | Machine-development RF-voltage-modulation programmes |
+| [machines/ps/](machines/ps/)  | CERN **PS**  | Proof-of-principle |
+| [md/](md/) | PS and SPS | Machine-development RF-voltage-modulation programmes |
 
 ## Repository layout
 
