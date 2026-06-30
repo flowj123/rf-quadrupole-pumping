@@ -1,0 +1,17 @@
+# Git LFS — large impedance-model data lives under impedance/.
+# Track heavy data files there by extension (source .py / .md stay in plain git).
+impedance/**/*.dat   filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.txt   filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.outx  filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.imp   filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.mat   filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.sav   filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.csv   filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.npz   filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.h5    filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.png   filter=lfs diff=lfs merge=lfs -text
+impedance/**/*.eps   filter=lfs diff=lfs merge=lfs -text
+
+# Normalise line endings for text source.
+*.py text eol=lf
+*.md text

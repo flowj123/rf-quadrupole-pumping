@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Virtual environment (424 MB; recreate from requirements.txt) ---
+env/
+venv/
+.venv/
+
+# --- Generated simulation output (kept on disk, not versioned) ---
+results/*
+!results/samples/
+figures/
+fig/
+fig_no_pumping_3e11/
+
+# --- Loose generated artefacts at the repo root ---
+/*.png
+/*.npz
+
+# --- Vendored blond_common: ship only the library, not its docs/notebooks ---
+blond_common/__doc/
+blond_common/__EXAMPLES/
+blond_common/__TESTS/
+
+# --- HTCondor / cluster scratch ---
+*.log
+*.out
+*.err
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
