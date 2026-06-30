@@ -84,6 +84,3 @@ Output is written under `results/<case_name>/`. Curated example figures live in
   `scipy.integrate.cumtrapz`, which was removed in recent SciPy (renamed `cumulative_trapezoid`).
   `machines/ps/rf_modulation_impedance.py` therefore needs an older SciPy, or a small compatibility
   shim, to run. The SPS and EiC studies are unaffected. See [machines/ps/README.md](machines/ps/README.md).
-- The near-duplicate SPS scripts (`quad_pumping.py`, `quad_pumping_func.py`,
-  `quad_pumping_noimpedance.py`) are kept separate for now; they could be merged into one
-  parametrised script later.
